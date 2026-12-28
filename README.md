@@ -1,10 +1,12 @@
-# Portfolio - Heber Daza
+# Heber Daza · Portafolio interactivo
 
-Este es el repositorio de mi portafolio profesional, desarrollado con React, TypeScript y Vite.
+El sitio reúne mi trabajo en una interfaz inspirada en una placa de circuito. La navegación en React y la ruta del chat se pueden explorar por separado.
+
+[Abrir demo](https://portfolio-heber-dazas-projects.vercel.app) · [Entrada de la interfaz](src/App.tsx) · [Servicio de conversación](api/chat.ts)
 
 ## Estado actual
 
-La aplicación actual funciona como un portafolio público de una sola superficie. El router monta `PublicHome` para `/*`; no se debe presentar como un dashboard privado operativo sin verificar primero una implementación de autenticación y rutas protegidas.
+La ruta pública carga `PublicHome` para todas las direcciones. El repositorio muestra la experiencia pública del sitio.
 
 ## 🚀 Tecnologías Utilizadas
 
