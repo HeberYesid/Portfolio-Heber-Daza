@@ -2,3 +2,12 @@ allowBuilds:
   esbuild: set this to true or false
 onlyBuiltDependencies:
   - esbuild
+
+overrides:
+  "postcss-selector-parser@>=4.0.0-rc.0 <6.1.6": "6.1.6"
+  "minimatch@>=11.0.6 <=11.0.9": "11.0.10"
+  "cross-spawn@>=7.0.0 <7.1.1": "7.1.1"
+  "undici@>=7.0.0 <7.30.1": "7.30.1"
+  "source-map-js@>=1.0.0 <1.2.2": "1.2.2"
+  "brace-expansion@<1.1.21": "1.1.21"
+  "js-yaml@>=4.0.0 <4.3.2": "4.3.2"
